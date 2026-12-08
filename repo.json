@@ -112,13 +112,26 @@
         "21",
         "22",
         "23"
+    },
+    {
+      "beta": false,
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Youtube",
+      "downloadURL": "https://github.com/xENWewho/AltHub-Store/releases/download/sideloaded/Youtube-Kace-21.49.5.ipa ",
+      "iconURL": "https://raw.githubusercontent.com/xENWewho/AltHub-Store/refs/heads/main/Youtube.png",
+      "localizedDescription": "YouTube is a video-sharing platform where users can watch, upload, and share videos, discover new content, follow creators, and explore entertainment, tutorials, music, gaming, and more.",
+      "name": "Youtube-Kace",
+      "screenshotURLs": [
+        "24",
+        "25",
+        "26"
       ],
       "size": 170172480,
-      "subtitle": "Tweak 4.4",
+      "subtitle": "Tweak 1.2.1",
       "tintColor": "018084",
-      "version": "App 11.97",
-      "versionDate": "2026-06-03T14:00:00-07:00",
-      "versionDescription": "**24"
+      "version": "App 21.49.5",
+      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDescription": "**27"
     }
   ],
   "identifier": "com.althub-store.source",
