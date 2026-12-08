@@ -17,7 +17,7 @@
       "subtitle": "Tweak 1.1.2",
       "tintColor": "018084",
       "version": "App 587.0",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**4"
     },
     {
@@ -37,7 +37,7 @@
       "subtitle": "Tweak 7.3",
       "tintColor": "018084",
       "version": "App 458.0.0",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**8"
     },
     {
@@ -57,7 +57,7 @@
       "subtitle": "Tweak 1.0.2",
       "tintColor": "018084",
       "version": "App 589.0.0",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**12"
     },
     {
@@ -77,14 +77,14 @@
       "subtitle": "Tweak 1.4.1",
       "tintColor": "018084",
       "version": "App 48.0.0",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**16"
     },
     {
       "beta": false,
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "Whatsapp",
-      "downloadURL": "https://github.com/xENWewho/AltHub-Store/releases/download/sideloaded/Whatsapp-Watusi-26.42.77.ipa",
+      "downloadURL": "https://github.com/xENWewho/AltHub-Store/releases/download/sideloaded/Whatsapp-Watusi-26.46.72.ipa",
       "iconURL": "https://raw.githubusercontent.com/xENWewho/AltHub-Store/refs/heads/main/Whatsapp.png",
       "localizedDescription": "WhatsApp is an app where people can send messages, make calls, send photos, videos, and voice messages to each other using the internet. \n\n It’s mainly for talking with friends, family, or groups easily and for free, without using regular text messaging or phone call minutes.",
       "name": "Whatsapp Watusi 💵",
@@ -94,10 +94,10 @@
         "19"
       ],
       "size": 130172480,
-      "subtitle": "Tweak 1.3.30",
+      "subtitle": "Tweak 1.3.3",
       "tintColor": "018084",
-      "version": "App 26.42.77",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "version": "App 26.46.72",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**20"
     },
     {
@@ -130,7 +130,7 @@
       "subtitle": "Tweak 1.2.1",
       "tintColor": "018084",
       "version": "App 21.49.5",
-      "versionDate": "2026-12-03T14:00:00-07:00",
+      "versionDate": "2026-12-07T14:00:00-07:00",
       "versionDescription": "**27"
     }
   ],
