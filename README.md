@@ -9,8 +9,10 @@ Welcome to **AltHub-Store** ! Here, you’ll find a curated selection of tweaked
 | Tweak Name               | Download Link                                                                                       | Description                                                                                                                   |
 |--------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------                                                                                              |
 | **BH Twitter**          | [Download](https://github.com/BandarHL/BHTwitter)                                                   | Enhance your Twitter experience with custom options.       |
+| **FacebookPlus**   | [Download] (https://github.com/shajon-dev/Facebook-Plus)                                                       | The ultimate privacy and enhancement tweak for the Facebook iOS app.|
 | **Flow For Messenger**   | [Download](https://github.com/dayanch96/Flow)                                                       | A lightweight Messenger enhancer                                                                                              |
-| **Glow For Facebook**    | [Download](https://github.com/dayanch96/Glow)                                                       | A simple, clean, and powerful tweak for Facebook.                                                                                                                               
+| **Glow For Facebook**    | [Download](https://github.com/dayanch96/Glow)                                                       | A simple, clean, and powerful tweak for Facebook.
+| **MessengerPlusX**    | [Download]((https://github.com/shajon-dev/Messenger-Plus)                                                       | The ultimate privacy and enhancement tweak for the Messenger iOS app.                                                                            | 
 | **MSGPlusX**    | [Download](https://t.me/DENS0R)                                                       | Make Messenger Better.                                                                            | 
 | **NeoFreeBird**    | [Download](https://github.com/NeoFreeBird/app)                                                      | A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications. |
 | **Reddit Filter**      | [Download](https://github.com/level3tjg/RedditFilter)                                               | Filter out unwanted content from your Reddit feed.                                                                            |
@@ -109,10 +111,11 @@ If you encounter any bugs, have any questions, or need support, please open an i
 Special thanks to the developers who made these tweaks possible:
 
 - [Developer of BH Twitter](https://x.com/BandarHL)
+- [Developer of FacebookPlus / MessengerPlus](https://t.me/ReFacebookPlus)
 - [Developer of Glow / Flow](https://x.com/Dayanch96)
 - [Developer of IGFormat](https://x.com/xDensor)
 - [Developer of MSGPlusX](https://x.com/xDensor)
-- [Developer of MSGPlusX](https://x.com/NeoFreeBird)
+- [Developer of NeoFreeBird](https://x.com/NeoFreeBird)
 - [Developer of Reddit Filter](https://x.com/level3tjg)
 - [Developer of Regram](https://x.com/FouadRaheb)
 - [Developer of VibeTok](https://x.com/xDensor)
