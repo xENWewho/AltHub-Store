@@ -7,7 +7,8 @@ Welcome to **AltHub-Store** ! Here, you’ll find a curated selection of tweaked
 ## 🚀 Featured Tweaks
 
 | Tweak Name               | Download Link                                                                                       | Description                                                                                                                   |
-|--------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------                                                                                              |
+|--------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------                                                 
+| **ASJTok**          | [Download](https://github.com/asjrx/ASJTok)                                                   | Privacy, download and playback options for TikTok - without changing how the app looks.       |
 | **BH Twitter**          | [Download](https://github.com/BandarHL/BHTwitter)                                                   | Enhance your Twitter experience with custom options.       |
 | **FacebookPlus**   | [Download](https://github.com/shajon-dev/Facebook-Plus)                                                       | The ultimate privacy and enhancement tweak for the Facebook iOS app.|
 | **Flow For Messenger**   | [Download](https://github.com/dayanch96/Flow)                                                       | A lightweight Messenger enhancer                                                                                              |
@@ -110,6 +111,7 @@ If you encounter any bugs, have any questions, or need support, please open an i
 
 Special thanks to the developers who made these tweaks possible:
 
+- [Developer of ASJTok](https://t.me/ASJTweaks)
 - [Developer of BH Twitter](https://x.com/BandarHL)
 - [Developer of FacebookPlus / MessengerPlus](https://t.me/ReFacebookPlus)
 - [Developer of Glow / Flow](https://x.com/Dayanch96)
