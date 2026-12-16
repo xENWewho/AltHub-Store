@@ -11,11 +11,13 @@ Welcome to **AltHub-Store** ! Here, you’ll find a curated selection of tweaked
 | **BH Twitter**          | [Download](https://github.com/BandarHL/BHTwitter)                                                   | Enhance your Twitter experience with custom options.       |
 | **Flow For Messenger**   | [Download](https://github.com/dayanch96/Flow)                                                       | A lightweight Messenger enhancer                                                                                              |
 | **Glow For Facebook**    | [Download](https://github.com/dayanch96/Glow)                                                       | A simple, clean, and powerful tweak for Facebook.                                                                                                                               
-| **MSGPlusX**    | [Download](https://t.me/DENS0R)                                                       | Make Messenger Better.                                                                             |                                                   
+| **MSGPlusX**    | [Download](https://t.me/DENS0R)                                                       | Make Messenger Better.                                                                            | 
+| **NeoFreeBird**    | [Download]([https://t.me/DENS0R](https://github.com/NeoFreeBird/app))                                                       | A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications. |
 | **Reddit Filter**      | [Download](https://github.com/level3tjg/RedditFilter)                                               | Filter out unwanted content from your Reddit feed.                                                                            |
 | **Regram**               | [Download](https://www.patreon.com/FouadRaheb)                                                      | Unlock advanced Instagram features.                                                                                           |
 | **VibeTok**              | [Download](https://t.me/DENS0R)                                                                     | Supercharge your experience on TikTok                                                                                         |
 | **Watusi**               | [Download](https://github.com/FouadRaheb/Watusi-for-WhatsApp)                                       | The all-in-one tweak for WhatsApp Messenger!                                                                                  |                                                           |
+| **YTKACE**         | [Download]([https://github.com/dayanch96/YTLite](https://github.com/itzzace/ytkace))                      | An open-source YouTube enhancement for iOS.                  
 | **YouTube Plus**         | [Download](https://github.com/dayanch96/YTLite)                                                     | A flexible enhancer for YouTube on iOS, featuring over hundred customizable options.                                          |
 | **YouTubeMusic Ultimate**| [Download](https://github.com/dayanch96/YTMusicUltimate)                                            | The best tweak for YouTube Music on iOS.                                                                                               |
 
@@ -110,10 +112,12 @@ Special thanks to the developers who made these tweaks possible:
 - [Developer of Glow / Flow](https://x.com/Dayanch96)
 - [Developer of IGFormat](https://x.com/xDensor)
 - [Developer of MSGPlusX](https://x.com/xDensor)
+- [Developer of MSGPlusX](https://x.com/NeoFreeBird)
 - [Developer of Reddit Filter](https://x.com/level3tjg)
 - [Developer of Regram](https://x.com/FouadRaheb)
 - [Developer of VibeTok](https://x.com/xDensor)
 - [Developer of Watusi](https://x.com/FouadRaheb)
+- [Developer of YTKACE](https://github.com/itzzace)
 - [Developer of Youtube Plus / YTMusicUltimate](https://x.com/Dayanch96)
 
 We truly appreciate their effort and creativity in enhancing the app experiences.
